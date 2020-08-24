@@ -1,4 +1,3 @@
-# CBlock 
 CBlock is a simple Layout component representing (resp. wrapping) a customizable \<div> block element  
 
 ### Dependencies 
