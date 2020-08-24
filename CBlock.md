@@ -31,3 +31,4 @@ CBlock is a simple Layout component representing (resp. wrapping) a single, cust
 | border| css border, no semicolon at end required |"0px solid black" | 
 | borderradius| css border-radius, no semicolon at end required |"0px" |  
 | boxshadow| css box-shadow | "0" | 4x css-length + 1x color <br> (e.g. "0px 2px 4px -1px rgba(0,0,0,0.2)")
+| addCSS | prop to add custom css features | "" | string <br> containing any css-style <br> closed by semicolon    
