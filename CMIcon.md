@@ -13,4 +13,7 @@ CMIcon is a simple data display component returning an material design font icon
 ### Props
 | Props       | Description    | Default     | Valid Input |
 | :------------- | :----------: | -----------: | -----------: |
-|  children | children of div block   | ?, undefined, null?    | any JSX element |
+|  iconname | iconname acc. to <br>https://material.io/resources/icons/   | "error"    | string <br> see https://material.io/resources/icons/ |
+|  iconsize | icon font size   | "24px"    | css-length (px, em, %...)  |
+|  color | icon color   | "black"    | css color  |
+|  background| icon background color   | "transparent"    | css color  |
