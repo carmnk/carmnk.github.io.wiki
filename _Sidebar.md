@@ -3,3 +3,6 @@ Layout Components
 * [CCenter](<CCenter>)
 * [CFloater](<CFloater>)
 * [CFlexRow](<CFlexRow>)
+
+Data Display Components 
+* [CMIcon](<CMIcon>)
