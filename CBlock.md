@@ -1,5 +1,11 @@
 CBlock is a simple Layout component representing (resp. wrapping) a single, customizable \<div> block element  
 
+### Component Characteristics  
+* React class component 
+
+### methods/functions/hooks 
+* render() 
+
 ### Dependencies 
 * @emotion/core (simple css inline-styling)
 
