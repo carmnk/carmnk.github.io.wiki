@@ -17,3 +17,4 @@ CFloater is a simple Layout component representing (resp. wrapping) a single, fl
 | width | css width | "auto"  | css-length (px, em, %...) | 
 | height| css height| "auto"  | css-length (px, em, %...) | 
 | margin| css margin, no semicolon at end required |"0px" | css-length (px, em, %...) |
+| addCSS | prop to add custom css features | "" | string <br> containing any css-style <br> closed by semicolon    
