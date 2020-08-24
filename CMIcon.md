@@ -8,7 +8,8 @@ CMIcon is a simple data display component returning an material design font icon
 * none
 
 ### Dependencies 
-* \<head>..\<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>...\</head>
+* \<head>..\<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>...\</head> <br> which is done in html.js when using the project as starter 
+
 
 ### Props
 | Props       | Description    | Default     | Valid Input |
