@@ -12,15 +12,14 @@ CIconButton is an (user) input button component using Material UI's IconButton a
 ### Component Characteristics  
 * React functional component 
 
-### Methods/Functions/Hooks 
-* MUIIconBtnclass(p_background, p_backgroundhover) - customizes Material UI's IconButon 
-* MUITooltipclass(p_background, p_color) - customizes Material UI's Tooltip
-
-
 ### Dependencies 
 * @material-ui/core/IconButton
 * @material-ui/core/styles
 * @material-ui/core/Tooltip
+
+### Methods/Functions/Hooks 
+* MUIIconBtnclass(p_background, p_backgroundhover) - customizes Material UI's IconButon 
+* MUITooltipclass(p_background, p_color) - customizes Material UI's Tooltip
 
 ### Props
 | Props       | Description    | Default     | Valid Input |
