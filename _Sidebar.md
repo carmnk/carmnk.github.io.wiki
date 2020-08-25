@@ -10,3 +10,6 @@ Data Display Components
 User Input Components 
 * [CIconButton](<CIconButton>)
 * [CToggleIconButton](<CToggleIconButton>)
+
+Navigation 
+* [CBottomNav](<CBottomNav>)
