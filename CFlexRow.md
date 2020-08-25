@@ -10,15 +10,15 @@ CFlexRow is a Layout component representing a \<div> Flexbox containing n flex \
 ### Component Characteristics  
 * React class component 
 
+### Dependencies 
+* @emotion/core (simple css inline-styling)
+* Context (experimental) 
+
 ### Methods/Functions/Hooks 
 * render() 
 * componentDidMount() - no functionality/experimental except of adding window.resize event listener 
 * componentDidUpdate() - no functionality/experimental 
 * onResize() - no functionality/experimental 
-
-### Dependencies 
-* @emotion/core (simple css inline-styling)
-* Context (experimental) 
 
 ### Props
 | Props       | Description    | Default     | Valid Input |
