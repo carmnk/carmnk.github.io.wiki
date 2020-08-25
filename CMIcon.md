@@ -4,12 +4,11 @@ CMIcon is a simple data display component returning an material design font icon
 ### Component Characteristics  
 * React functional component 
 
-### Methods/Functions/Hooks 
-* none
-
 ### Dependencies 
 * \<head>..\<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>...\</head> <br> which is done in html.js when using the project as starter 
 
+### Methods/Functions/Hooks 
+* none
 
 ### Props
 | Props       | Description    | Default     | Valid Input |
