@@ -3,11 +3,11 @@ CFloater is a simple Layout component representing (resp. wrapping) a single, fl
 ### Component Characteristics  
 * React class component 
 
-### Methods/Functions/Hooks 
-* render() 
-
 ### Dependencies 
 * @emotion/core (simple css inline-styling)
+
+### Methods/Functions/Hooks 
+* render() 
 
 ### Props
 | Props       | Description    | Default     | Valid Input |
