@@ -1,4 +1,4 @@
-CIconButton is (user) input button component using Material UI's IconButton and Tooltip. It's basically composed like that.  
+CIconButton is an (user) input button component using Material UI's IconButton and Tooltip. It's basically composed like that.  
 
 `<Tooltip> `<br>
 `<IconButton> `<br>
