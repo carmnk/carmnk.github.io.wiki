@@ -21,18 +21,17 @@ The component is basically composed like that.
 ### Component Characteristics  
 * React functional component 
 
-### Methods/Functions/Hooks 
-* MUIIconBtnclass(p_background, p_backgroundhover) - customizes Material UI's IconButon 
-* MUITooltipclass(p_background, p_color) - customizes Material UI's Tooltip
-* Toggle()
-* jsxOnClick() - wrapping Toggle() and the external OnClick (Hook?)
-
-
 ### Dependencies 
 * @material-ui/core/IconButton
 * @material-ui/core/styles
 * @material-ui/core/Tooltip
 * [CIconButton](<CIconButton>)
+
+### Methods/Functions/Hooks 
+* MUIIconBtnclass(p_background, p_backgroundhover) - customizes Material UI's IconButon 
+* MUITooltipclass(p_background, p_color) - customizes Material UI's Tooltip
+* Toggle()
+* jsxOnClick() - wrapping Toggle() and the external OnClick (Hook?)
 
 ### Props
 | Props       | Description    | Default     | Valid Input |
