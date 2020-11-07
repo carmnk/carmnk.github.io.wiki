@@ -11,6 +11,7 @@
      b) function  = (val) => {return someboolvar}, function with Textfield's value as parameter that returns individual error state 
    * onChange: just like MUI's onChange prop but added error check function before your props function is exec. 
    * onEnter = (val) => doSomething(), function with Textfield's value as parameter that will be executed when user presses enter (device or Icon) 
+   * onDeleteInput ("") => doSomething(), function (passing emptied Textfield), required for value-controlled Textfields (see MUI, if value is set user interaction will not modify textfield without additional code)
    * defaultValue - just like MUI's defaultValue but added error check function 
    * inputRef - MUI's inputRef to the input html element. will be used but forwarded just like MUI does.
    * InputProps -  MUI's inputProps but added endAdornment (see props below) -> currently InputProps.endAdornment  provided by prop is not considered because it's overwritten with preset Iconbuttons 
