@@ -13,7 +13,7 @@
    * onEnter = (val) => doSomething(), function with Textfield's value as parameter that will be executed when user presses enter (device or Icon) 
    * defaultValue - just like MUI's defaultValue but added error check function 
    * inputRef - MUI's inputRef to the input html element. will be used but forwarded just like MUI does.
-   * InputProps -  MUI's inputProps but added endAdornment (see props below) -> currently InputProps is not considered because it's overwritten with preset Iconbuttons 
+   * InputProps -  MUI's inputProps but added endAdornment (see props below) -> currently InputProps.endAdornment  provided by prop is not considered because it's overwritten with preset Iconbuttons 
      a) useDelBtn - determines if delete IconButton shall be added inside input (on the right)  
      b) usePasteBtn - determines if paste Iconbutton shall be added inside input (on the right) 
      c) useEnterBtn - determines if enter Iconbutton shall be added inside input (on the right)
@@ -35,3 +35,9 @@
 #### Customization 
 - Component can be customized by using a MUI ThemeProvider - palette.primary.main and palette.error.main are used for underline (default, resp. MUI prop variant: normal/filled) resp bordercolor (MUI prop variant: outlined) 
 - one-time situation customization is currently not yet supported (not yet implemented or is it? props are forwarded, should actually work!?)
+
+#### Limitations/ TODO
+- Paste by click on Paste-IconButton requires user consent 
+- MUI's error is not supported but replaced by IsError prop 
+- InputProps.endAdornment  provided by prop is not considered because it's overwritten with preset Iconbuttons  (currently even if all Bottons are disabled (useDelBtn , usePasteBtn , useEnterBtn) = false
+- IconButtons are currently not customizable (icon, color, size)
