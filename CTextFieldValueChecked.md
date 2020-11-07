@@ -1,8 +1,9 @@
 ### CTextFieldValueChecked: 
 ####  Dependencies
-   * React, useRef, useState from react
+   * React, useRef, useState, useEffect from react
    * MUI: TextField, IconButton, InputAdornment
-   * MDI: Icon, mdiDelete, mdiSubdirectoryArrowLeft
+   * MDI: Icon, mdiDelete, mdiSubdirectoryArrowLeft, mdiContentPaste
+   * clipboardy: import * as clipboardy from clipboardy; 
    * Utils: useCombinedRefs
 ####  Props
    * isError (will provoke rerender if prop is changed):
