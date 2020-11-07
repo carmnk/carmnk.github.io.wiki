@@ -34,4 +34,4 @@
 
 #### Customization 
 - Component can be customized by using a MUI ThemeProvider - palette.primary.main and palette.error.main are used for underline (default, resp. MUI prop variant: normal/filled) resp bordercolor (MUI prop variant: outlined) 
-- one-time situation customization is currently not yet supported (not yet implemented)
+- one-time situation customization is currently not yet supported (not yet implemented or is it? props are forwarded, should actually work!?)
